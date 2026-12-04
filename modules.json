@@ -4405,59 +4405,81 @@
         },
         "yuvarlak": "28px",
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "badge": {
+          "tr": "Ekibimiz",
+          "en": "Our team",
+          "ar": "فريقنا"
+        },
+        "title": {
+          "tr": "Ajans ekibi",
+          "en": "The agency team",
+          "ar": "فريق الوكالة"
+        },
+        "description": {
+          "tr": "Kurgusal örnek kadro; fotoğraf kullanılmamıştır.",
+          "en": "A fictional sample team; no photographs are used.",
+          "ar": "فريق افتراضي للعرض؛ دون استخدام صور."
+        }
       },
       "data": [
         {
-          "ad": {
+          "name": {
             "tr": "Deniz Akın",
             "en": "Deniz Akin",
             "ar": "دنيز أكين"
           },
-          "unvan": {
+          "role": {
             "tr": "Kreatif direktör",
             "en": "Creative director",
             "ar": "مدير إبداعي"
           },
-          "metin": {
+          "bio": {
             "tr": "Marka kimliği ve kampanya fikirlerini yönetir.",
             "en": "Leads brand identity and campaign ideas.",
             "ar": "يقود هوية العلامة وأفكار الحملات."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": {
+          "name": {
             "tr": "Ece Tunç",
             "en": "Ece Tunc",
             "ar": "إجه تونتش"
           },
-          "unvan": {
+          "role": {
             "tr": "Dijital strateji",
             "en": "Digital strategy",
             "ar": "الاستراتيجية الرقمية"
           },
-          "metin": {
+          "bio": {
             "tr": "Reklam planlarını ve ölçüm süreçlerini yürütür.",
             "en": "Runs ad plans and measurement.",
             "ar": "تدير خطط الإعلان وعمليات القياس."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": {
+          "name": {
             "tr": "Kaan Yurt",
             "en": "Kaan Yurt",
             "ar": "كان يورت"
           },
-          "unvan": {
+          "role": {
             "tr": "Video yönetmeni",
             "en": "Video director",
             "ar": "مخرج فيديو"
           },
-          "metin": {
+          "bio": {
             "tr": "Tanıtım filmlerinin çekim ve kurgusunu yönetir.",
             "en": "Directs the shooting and editing of promo films.",
             "ar": "يدير تصوير ومونتاج الأفلام الترويجية."
-          }
+          },
+          "img": ""
         }
       ],
       "category": "team",
